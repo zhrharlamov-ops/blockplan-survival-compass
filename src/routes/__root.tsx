@@ -86,7 +86,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
        name: "google-site-verification", 
        content: "UYKKszPgP15Gs8uS9_uU_viS0Zyvq3dVC4Ta94M2NYY" ,
-      }
+      },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "BlockPlan — калькуляторы для Minecraft" },
       { name: "description", content: "Калькуляторы и гайды для выживания в Minecraft Java: ресурсы, маяк, портал, зелья, опыт, хранилище." },
