@@ -10,33 +10,232 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DisclosureRouteImport } from './routes/disclosure'
+import { Route as FavoritesRouteImport } from './routes/favorites'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as SearchRouteImport } from './routes/search'
+import { Route as GuidesIndexRouteImport } from './routes/guides.index'
+import { Route as GuidesSlugRouteImport } from './routes/guides.$slug'
+import { Route as ToolsIndexRouteImport } from './routes/tools.index'
+import { Route as ToolsBeaconRouteImport } from './routes/tools.beacon'
+import { Route as ToolsBrewingRouteImport } from './routes/tools.brewing'
+import { Route as ToolsNetherPortalRouteImport } from './routes/tools.nether-portal'
+import { Route as ToolsResourcesRouteImport } from './routes/tools.resources'
+import { Route as ToolsStorageRouteImport } from './routes/tools.storage'
+import { Route as ToolsXpRouteImport } from './routes/tools.xp'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DisclosureRoute = DisclosureRouteImport.update({
+  id: '/disclosure',
+  path: '/disclosure',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FavoritesRoute = FavoritesRouteImport.update({
+  id: '/favorites',
+  path: '/favorites',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SearchRoute = SearchRouteImport.update({
+  id: '/search',
+  path: '/search',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuidesIndexRoute = GuidesIndexRouteImport.update({
+  id: '/guides/',
+  path: '/guides/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuidesSlugRoute = GuidesSlugRouteImport.update({
+  id: '/guides/$slug',
+  path: '/guides/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsIndexRoute = ToolsIndexRouteImport.update({
+  id: '/tools/',
+  path: '/tools/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsBeaconRoute = ToolsBeaconRouteImport.update({
+  id: '/tools/beacon',
+  path: '/tools/beacon',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsBrewingRoute = ToolsBrewingRouteImport.update({
+  id: '/tools/brewing',
+  path: '/tools/brewing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsNetherPortalRoute = ToolsNetherPortalRouteImport.update({
+  id: '/tools/nether-portal',
+  path: '/tools/nether-portal',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsResourcesRoute = ToolsResourcesRouteImport.update({
+  id: '/tools/resources',
+  path: '/tools/resources',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsStorageRoute = ToolsStorageRouteImport.update({
+  id: '/tools/storage',
+  path: '/tools/storage',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsXpRoute = ToolsXpRouteImport.update({
+  id: '/tools/xp',
+  path: '/tools/xp',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/disclosure': typeof DisclosureRoute
+  '/favorites': typeof FavoritesRoute
+  '/privacy': typeof PrivacyRoute
+  '/search': typeof SearchRoute
+  '/guides/$slug': typeof GuidesSlugRoute
+  '/tools/beacon': typeof ToolsBeaconRoute
+  '/tools/brewing': typeof ToolsBrewingRoute
+  '/tools/nether-portal': typeof ToolsNetherPortalRoute
+  '/tools/resources': typeof ToolsResourcesRoute
+  '/tools/storage': typeof ToolsStorageRoute
+  '/tools/xp': typeof ToolsXpRoute
+  '/guides/': typeof GuidesIndexRoute
+  '/tools/': typeof ToolsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/disclosure': typeof DisclosureRoute
+  '/favorites': typeof FavoritesRoute
+  '/privacy': typeof PrivacyRoute
+  '/search': typeof SearchRoute
+  '/guides/$slug': typeof GuidesSlugRoute
+  '/tools/beacon': typeof ToolsBeaconRoute
+  '/tools/brewing': typeof ToolsBrewingRoute
+  '/tools/nether-portal': typeof ToolsNetherPortalRoute
+  '/tools/resources': typeof ToolsResourcesRoute
+  '/tools/storage': typeof ToolsStorageRoute
+  '/tools/xp': typeof ToolsXpRoute
+  '/guides': typeof GuidesIndexRoute
+  '/tools': typeof ToolsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/disclosure': typeof DisclosureRoute
+  '/favorites': typeof FavoritesRoute
+  '/privacy': typeof PrivacyRoute
+  '/search': typeof SearchRoute
+  '/guides/$slug': typeof GuidesSlugRoute
+  '/tools/beacon': typeof ToolsBeaconRoute
+  '/tools/brewing': typeof ToolsBrewingRoute
+  '/tools/nether-portal': typeof ToolsNetherPortalRoute
+  '/tools/resources': typeof ToolsResourcesRoute
+  '/tools/storage': typeof ToolsStorageRoute
+  '/tools/xp': typeof ToolsXpRoute
+  '/guides/': typeof GuidesIndexRoute
+  '/tools/': typeof ToolsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/disclosure'
+    | '/favorites'
+    | '/privacy'
+    | '/search'
+    | '/guides/$slug'
+    | '/tools/beacon'
+    | '/tools/brewing'
+    | '/tools/nether-portal'
+    | '/tools/resources'
+    | '/tools/storage'
+    | '/tools/xp'
+    | '/guides/'
+    | '/tools/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/disclosure'
+    | '/favorites'
+    | '/privacy'
+    | '/search'
+    | '/guides/$slug'
+    | '/tools/beacon'
+    | '/tools/brewing'
+    | '/tools/nether-portal'
+    | '/tools/resources'
+    | '/tools/storage'
+    | '/tools/xp'
+    | '/guides'
+    | '/tools'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/disclosure'
+    | '/favorites'
+    | '/privacy'
+    | '/search'
+    | '/guides/$slug'
+    | '/tools/beacon'
+    | '/tools/brewing'
+    | '/tools/nether-portal'
+    | '/tools/resources'
+    | '/tools/storage'
+    | '/tools/xp'
+    | '/guides/'
+    | '/tools/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
+  DisclosureRoute: typeof DisclosureRoute
+  FavoritesRoute: typeof FavoritesRoute
+  PrivacyRoute: typeof PrivacyRoute
+  SearchRoute: typeof SearchRoute
+  GuidesSlugRoute: typeof GuidesSlugRoute
+  ToolsBeaconRoute: typeof ToolsBeaconRoute
+  ToolsBrewingRoute: typeof ToolsBrewingRoute
+  ToolsNetherPortalRoute: typeof ToolsNetherPortalRoute
+  ToolsResourcesRoute: typeof ToolsResourcesRoute
+  ToolsStorageRoute: typeof ToolsStorageRoute
+  ToolsXpRoute: typeof ToolsXpRoute
+  GuidesIndexRoute: typeof GuidesIndexRoute
+  ToolsIndexRoute: typeof ToolsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +247,131 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/disclosure': {
+      id: '/disclosure'
+      path: '/disclosure'
+      fullPath: '/disclosure'
+      preLoaderRoute: typeof DisclosureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/favorites': {
+      id: '/favorites'
+      path: '/favorites'
+      fullPath: '/favorites'
+      preLoaderRoute: typeof FavoritesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/search': {
+      id: '/search'
+      path: '/search'
+      fullPath: '/search'
+      preLoaderRoute: typeof SearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guides/': {
+      id: '/guides/'
+      path: '/guides'
+      fullPath: '/guides/'
+      preLoaderRoute: typeof GuidesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guides/$slug': {
+      id: '/guides/$slug'
+      path: '/guides/$slug'
+      fullPath: '/guides/$slug'
+      preLoaderRoute: typeof GuidesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/': {
+      id: '/tools/'
+      path: '/tools'
+      fullPath: '/tools/'
+      preLoaderRoute: typeof ToolsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/beacon': {
+      id: '/tools/beacon'
+      path: '/tools/beacon'
+      fullPath: '/tools/beacon'
+      preLoaderRoute: typeof ToolsBeaconRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/brewing': {
+      id: '/tools/brewing'
+      path: '/tools/brewing'
+      fullPath: '/tools/brewing'
+      preLoaderRoute: typeof ToolsBrewingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/nether-portal': {
+      id: '/tools/nether-portal'
+      path: '/tools/nether-portal'
+      fullPath: '/tools/nether-portal'
+      preLoaderRoute: typeof ToolsNetherPortalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/resources': {
+      id: '/tools/resources'
+      path: '/tools/resources'
+      fullPath: '/tools/resources'
+      preLoaderRoute: typeof ToolsResourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/storage': {
+      id: '/tools/storage'
+      path: '/tools/storage'
+      fullPath: '/tools/storage'
+      preLoaderRoute: typeof ToolsStorageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/xp': {
+      id: '/tools/xp'
+      path: '/tools/xp'
+      fullPath: '/tools/xp'
+      preLoaderRoute: typeof ToolsXpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
+  DisclosureRoute: DisclosureRoute,
+  FavoritesRoute: FavoritesRoute,
+  PrivacyRoute: PrivacyRoute,
+  SearchRoute: SearchRoute,
+  GuidesSlugRoute: GuidesSlugRoute,
+  ToolsBeaconRoute: ToolsBeaconRoute,
+  ToolsBrewingRoute: ToolsBrewingRoute,
+  ToolsNetherPortalRoute: ToolsNetherPortalRoute,
+  ToolsResourcesRoute: ToolsResourcesRoute,
+  ToolsStorageRoute: ToolsStorageRoute,
+  ToolsXpRoute: ToolsXpRoute,
+  GuidesIndexRoute: GuidesIndexRoute,
+  ToolsIndexRoute: ToolsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

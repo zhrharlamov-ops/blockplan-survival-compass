@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Game math lives in src/lib/mc/*.ts as pure functions; pages only render. Why: testable, client-only.
+- Tool/guide registry is src/lib/content.ts; site placeholders in src/lib/site.ts. Why: one place to edit.
+- Ad slots render labelled empty placeholders; analytics only when VITE_ANALYTICS_ID is set. Why: no fake ads/tracking.
