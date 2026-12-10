@@ -83,6 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     // twitter:image here: every page without its own would inherit the root's preview image.
     meta: [
       { charSet: "utf-8" },
+      { name: "google-site-verification", content: "UYKKszPgP15Gs8uS9_uU" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "BlockPlan — калькуляторы для Minecraft" },
       { name: "description", content: "Калькуляторы и гайды для выживания в Minecraft Java: ресурсы, маяк, портал, зелья, опыт, хранилище." },
