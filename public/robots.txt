@@ -12,3 +12,7 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+User-agent: Yandex
+Allow: /
+Sitemap: https://blockplan-survival-compass.lovable.app/sitemap.xml
