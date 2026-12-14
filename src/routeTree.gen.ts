@@ -21,7 +21,10 @@ import { Route as GuidesSlugRouteImport } from './routes/guides.$slug'
 import { Route as ToolsIndexRouteImport } from './routes/tools.index'
 import { Route as ToolsBeaconRouteImport } from './routes/tools.beacon'
 import { Route as ToolsBrewingRouteImport } from './routes/tools.brewing'
+import { Route as ToolsCoordinatesRouteImport } from './routes/tools.coordinates'
+import { Route as ToolsIronFarmRouteImport } from './routes/tools.iron-farm'
 import { Route as ToolsNetherPortalRouteImport } from './routes/tools.nether-portal'
+import { Route as ToolsRailsRouteImport } from './routes/tools.rails'
 import { Route as ToolsResourcesRouteImport } from './routes/tools.resources'
 import { Route as ToolsStorageRouteImport } from './routes/tools.storage'
 import { Route as ToolsXpRouteImport } from './routes/tools.xp'
@@ -86,9 +89,24 @@ const ToolsBrewingRoute = ToolsBrewingRouteImport.update({
   path: '/tools/brewing',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ToolsCoordinatesRoute = ToolsCoordinatesRouteImport.update({
+  id: '/tools/coordinates',
+  path: '/tools/coordinates',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsIronFarmRoute = ToolsIronFarmRouteImport.update({
+  id: '/tools/iron-farm',
+  path: '/tools/iron-farm',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ToolsNetherPortalRoute = ToolsNetherPortalRouteImport.update({
   id: '/tools/nether-portal',
   path: '/tools/nether-portal',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsRailsRoute = ToolsRailsRouteImport.update({
+  id: '/tools/rails',
+  path: '/tools/rails',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ToolsResourcesRoute = ToolsResourcesRouteImport.update({
@@ -118,7 +136,10 @@ export interface FileRoutesByFullPath {
   '/guides/$slug': typeof GuidesSlugRoute
   '/tools/beacon': typeof ToolsBeaconRoute
   '/tools/brewing': typeof ToolsBrewingRoute
+  '/tools/coordinates': typeof ToolsCoordinatesRoute
+  '/tools/iron-farm': typeof ToolsIronFarmRoute
   '/tools/nether-portal': typeof ToolsNetherPortalRoute
+  '/tools/rails': typeof ToolsRailsRoute
   '/tools/resources': typeof ToolsResourcesRoute
   '/tools/storage': typeof ToolsStorageRoute
   '/tools/xp': typeof ToolsXpRoute
@@ -136,7 +157,10 @@ export interface FileRoutesByTo {
   '/guides/$slug': typeof GuidesSlugRoute
   '/tools/beacon': typeof ToolsBeaconRoute
   '/tools/brewing': typeof ToolsBrewingRoute
+  '/tools/coordinates': typeof ToolsCoordinatesRoute
+  '/tools/iron-farm': typeof ToolsIronFarmRoute
   '/tools/nether-portal': typeof ToolsNetherPortalRoute
+  '/tools/rails': typeof ToolsRailsRoute
   '/tools/resources': typeof ToolsResourcesRoute
   '/tools/storage': typeof ToolsStorageRoute
   '/tools/xp': typeof ToolsXpRoute
@@ -155,7 +179,10 @@ export interface FileRoutesById {
   '/guides/$slug': typeof GuidesSlugRoute
   '/tools/beacon': typeof ToolsBeaconRoute
   '/tools/brewing': typeof ToolsBrewingRoute
+  '/tools/coordinates': typeof ToolsCoordinatesRoute
+  '/tools/iron-farm': typeof ToolsIronFarmRoute
   '/tools/nether-portal': typeof ToolsNetherPortalRoute
+  '/tools/rails': typeof ToolsRailsRoute
   '/tools/resources': typeof ToolsResourcesRoute
   '/tools/storage': typeof ToolsStorageRoute
   '/tools/xp': typeof ToolsXpRoute
@@ -175,7 +202,10 @@ export interface FileRouteTypes {
     | '/guides/$slug'
     | '/tools/beacon'
     | '/tools/brewing'
+    | '/tools/coordinates'
+    | '/tools/iron-farm'
     | '/tools/nether-portal'
+    | '/tools/rails'
     | '/tools/resources'
     | '/tools/storage'
     | '/tools/xp'
@@ -193,7 +223,10 @@ export interface FileRouteTypes {
     | '/guides/$slug'
     | '/tools/beacon'
     | '/tools/brewing'
+    | '/tools/coordinates'
+    | '/tools/iron-farm'
     | '/tools/nether-portal'
+    | '/tools/rails'
     | '/tools/resources'
     | '/tools/storage'
     | '/tools/xp'
@@ -211,7 +244,10 @@ export interface FileRouteTypes {
     | '/guides/$slug'
     | '/tools/beacon'
     | '/tools/brewing'
+    | '/tools/coordinates'
+    | '/tools/iron-farm'
     | '/tools/nether-portal'
+    | '/tools/rails'
     | '/tools/resources'
     | '/tools/storage'
     | '/tools/xp'
@@ -230,7 +266,10 @@ export interface RootRouteChildren {
   GuidesSlugRoute: typeof GuidesSlugRoute
   ToolsBeaconRoute: typeof ToolsBeaconRoute
   ToolsBrewingRoute: typeof ToolsBrewingRoute
+  ToolsCoordinatesRoute: typeof ToolsCoordinatesRoute
+  ToolsIronFarmRoute: typeof ToolsIronFarmRoute
   ToolsNetherPortalRoute: typeof ToolsNetherPortalRoute
+  ToolsRailsRoute: typeof ToolsRailsRoute
   ToolsResourcesRoute: typeof ToolsResourcesRoute
   ToolsStorageRoute: typeof ToolsStorageRoute
   ToolsXpRoute: typeof ToolsXpRoute
@@ -324,11 +363,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ToolsBrewingRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tools/coordinates': {
+      id: '/tools/coordinates'
+      path: '/tools/coordinates'
+      fullPath: '/tools/coordinates'
+      preLoaderRoute: typeof ToolsCoordinatesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/iron-farm': {
+      id: '/tools/iron-farm'
+      path: '/tools/iron-farm'
+      fullPath: '/tools/iron-farm'
+      preLoaderRoute: typeof ToolsIronFarmRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tools/nether-portal': {
       id: '/tools/nether-portal'
       path: '/tools/nether-portal'
       fullPath: '/tools/nether-portal'
       preLoaderRoute: typeof ToolsNetherPortalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/rails': {
+      id: '/tools/rails'
+      path: '/tools/rails'
+      fullPath: '/tools/rails'
+      preLoaderRoute: typeof ToolsRailsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tools/resources': {
@@ -366,7 +426,10 @@ const rootRouteChildren: RootRouteChildren = {
   GuidesSlugRoute: GuidesSlugRoute,
   ToolsBeaconRoute: ToolsBeaconRoute,
   ToolsBrewingRoute: ToolsBrewingRoute,
+  ToolsCoordinatesRoute: ToolsCoordinatesRoute,
+  ToolsIronFarmRoute: ToolsIronFarmRoute,
   ToolsNetherPortalRoute: ToolsNetherPortalRoute,
+  ToolsRailsRoute: ToolsRailsRoute,
   ToolsResourcesRoute: ToolsResourcesRoute,
   ToolsStorageRoute: ToolsStorageRoute,
   ToolsXpRoute: ToolsXpRoute,

@@ -10,8 +10,8 @@ export const CATEGORIES: Record<Category, { name: string; description: string }>
 };
 
 export interface ToolMeta {
-  slug: "resources" | "beacon" | "nether-portal" | "brewing" | "xp" | "storage";
-  path: "/tools/resources" | "/tools/beacon" | "/tools/nether-portal" | "/tools/brewing" | "/tools/xp" | "/tools/storage";
+  slug: "resources" | "beacon" | "nether-portal" | "brewing" | "xp" | "storage" | "iron-farm" | "coordinates" | "rails";
+  path: "/tools/resources" | "/tools/beacon" | "/tools/nether-portal" | "/tools/brewing" | "/tools/xp" | "/tools/storage" | "/tools/iron-farm" | "/tools/coordinates" | "/tools/rails";
   title: string;
   short: string;
   seoTitle: string;
@@ -64,6 +64,27 @@ export const TOOLS: ToolMeta[] = [
     seoTitle: "Калькулятор сундуков и шалкеров Minecraft | BlockPlan",
     seoDescription: "Переведите количество предметов в стаки, сундуки, двойные сундуки и шалкеры. Учитывает предметы по 64, 16 и 1 в стаке.",
     category: "storage", keywords: ["сундук", "шалкер", "хранение", "стак", "инвентарь", "склад"], icon: "package", popular: false,
+  },
+  {
+    slug: "iron-farm", path: "/tools/iron-farm", title: "Материалы для железной фермы",
+    short: "Смета простой модульной фермы: блоки, кровати, воронки, стекло и исходные ресурсы.",
+    seoTitle: "Калькулятор материалов для железной фермы Minecraft | BlockPlan",
+    seoDescription: "Оцените материалы для простой модульной железной фермы Minecraft Java: от 1 до 8 модулей, блоки, кровати, воронки и исходные ресурсы.",
+    category: "progression", keywords: ["железная ферма", "големы", "жители", "ферма железа", "модули"], icon: "boxes", popular: true,
+  },
+  {
+    slug: "coordinates", path: "/tools/coordinates", title: "Координаты мира и Незера",
+    short: "Перевод X/Z по правилу 8:1, округление, разница координат и дистанция между точками.",
+    seoTitle: "Конвертер координат Незера и верхнего мира Minecraft | BlockPlan",
+    seoDescription: "Переведите координаты X/Z между Незером и верхним миром в Minecraft Java. Деление и умножение на 8, округление и дистанция.",
+    category: "nether", keywords: ["координаты", "незер", "верхний мир", "конвертер", "8:1", "расстояние"], icon: "map-pin", popular: true,
+  },
+  {
+    slug: "rails", path: "/tools/rails", title: "Калькулятор рельсовой линии",
+    short: "Обычные и энергорельсы по длине и шагу, редстоун-факелы и сырьё для крафта.",
+    seoTitle: "Калькулятор рельсов и вагонеточной линии Minecraft | BlockPlan",
+    seoDescription: "Посчитайте обычные рельсы, энергорельсы, редстоун-факелы и материалы для прямой вагонеточной линии в Minecraft Java.",
+    category: "building", keywords: ["рельсы", "энергорельсы", "вагонетка", "железная дорога", "редстоун факел"], icon: "train-front", popular: true,
   },
 ];
 
