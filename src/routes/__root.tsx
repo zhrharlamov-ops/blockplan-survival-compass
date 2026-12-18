@@ -15,6 +15,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { ANALYTICS_ID } from "@/lib/site";
+import { Analytics } from "@/components/site/Analytics";
 
 function NotFoundComponent() {
   return (
@@ -146,8 +147,8 @@ function RootComponent() {
         </main>
         <SiteFooter />
       </div>
-      {/* Optional analytics: OFF unless VITE_ANALYTICS_ID is set. Insert your provider's script here. */}
-      {ANALYTICS_ID ? <meta name="analytics-placeholder" content="configured" /> : null}
+      {/* Optional analytics: OFF unless an analytics ID is configured. */}
+      {ANALYTICS_ID ? <Analytics /> : null}
     </QueryClientProvider>
   );
 }
