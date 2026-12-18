@@ -23,12 +23,5 @@ export const ANALYTICS_ID: string | undefined =
   (import.meta.env["VITE_ANALYTICS_ID"] as string | undefined) ??
   (import.meta.env["VITE_LOVABLE_CONNECTOR_POSTHOG_API_KEY"] as string | undefined);
 
-/**
- * PostHog ingest host. EU Cloud by default; set VITE_ANALYTICS_REGION=us (or
- * let the connector report `us`) to switch without touching the code.
- */
-export const ANALYTICS_API_HOST =
-  ((import.meta.env["VITE_ANALYTICS_REGION"] ??
-    import.meta.env["VITE_LOVABLE_CONNECTOR_POSTHOG_REGION"]) as string | undefined) === "us"
-    ? "https://us.i.posthog.com"
-    : "https://eu.i.posthog.com";
+/** PostHog EU Cloud ingest host. */
+export const ANALYTICS_API_HOST = "https://eu.i.posthog.com";
